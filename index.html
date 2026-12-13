@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yuxuan Wang</title>
+<style>
+body{max-width:760px;margin:44px auto;padding:0 22px;color:#161616;font:15px/1.48 Lato,Arial,sans-serif}
+header,article{display:grid;align-items:center;gap:34px}
+header{grid-template-columns:1fr 30%}
+img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 24%;border-radius:50%}
+h1,h2{font-weight:400;line-height:1.2}
+h1,nav{text-align:center}
+h1{font-size:32px;margin:0 0 18px}
+h2{font-size:23px;margin:36px 0 16px}
+a{color:#1772d0;text-decoration:none}
+a:hover,a:focus{color:#d46400;text-decoration:underline}
+nav a{margin:0 7px}
+article{grid-template-columns:170px 1fr;margin:26px 0;gap:25px}
+article p{margin:7px 0 0}
+figure{margin:0;color:#35465a;font-size:12px;font-variant-numeric:tabular-nums}
+figcaption{font-weight:bold;margin-bottom:9px}
+figure div{margin:7px 0;background:linear-gradient(var(--bar,#377bb6) 0 0) left bottom/var(--w) 5px no-repeat;padding-bottom:7px}
+figure b{float:right}
+h3{font-size:16px;line-height:1.35;margin:0 0 5px}
+article{margin:30px 0}
+article+article{border-top:1px solid #e7eaee;padding-top:26px}
+.meta{color:#475569;font-size:14px}
+footer{text-align:right;font-size:13px;margin-top:42px}
+@media(max-width:650px){body{margin:24px auto}header,article{overflow-wrap:anywhere;grid-template-columns:minmax(0,1fr);gap:14px}img{grid-row:1;width:146px;justify-self:center}figure{width:100%;max-width:340px;grid-row:2}nav a{margin:0 3px}h1{font-size:28px}}
+</style>
+<main>
+<header>
+<div>
+<h1>Yuxuan Wang</h1>
+<p>I'm a master's student in artificial intelligence at the <a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a>, advised by Professor Xiaochu Zhang. I earned my bachelor's degree in communication engineering from Northeast Forestry University in 2024.</p>
+<p>My primary research focus is on algorithms for brain–computer interfaces (BCIs). I study how EEG decoders can generalize across people and tasks. I also work on AI for neuroscience (AI4Neuroscience) and large language models for science (LLM4Science).</p>
+<nav><a href="mailto:yx_wang@mail.ustc.edu.cn">yx_wang@mail.ustc.edu.cn</a> / <a href="https://github.com/YuuSenW">GitHub</a></nav>
+</div>
+<img src="portrait.jpeg" alt="Yuxuan Wang">
+</header>
+<h2 id="research">Research</h2>
+<article>
+<figure>
+<figcaption>Balanced accuracy gain<br>over EEGPT (percentage points)</figcaption>
+<div style="--w:98%"><b>+2.94</b>PhysioP300</div>
+<div style="--w:56.33%"><b>+1.69</b>KaggleERN</div>
+<div style="--w:24%"><b>+0.72</b>BCIC-2A</div>
+<div style="--w:47.67%"><b>+1.43</b>BCIC-2B</div>
+</figure>
+<div>
+<h3><a href="https://escholarship.org/uc/item/7wd8s47n">MoEEG: A Sparse Mixture-of-Experts Transformer for Universal EEG Representation Learning</a></h3>
+<strong>Yuxuan Wang</strong>, Sha Yang, Jiecheng Ren, Yusha Liu, Tianyuan Mei, Huixing Gou, and Xiaochu Zhang
+<div class="meta"><em>CogSci 2026</em> · Full paper</div>
+<a href="https://escholarship.org/uc/item/7wd8s47n">Paper</a> / <a href="https://github.com/YuuSenW/MoEEG">Code</a>
+<p>MoEEG models how EEG signals change over time and interact across electrodes. A sparse router selects experts for each input token. With the encoder frozen, a linear classifier outperformed BIOT, LaBraM, and EEGPT on all four benchmarks spanning P300, error-related negativity, and motor imagery.</p>
+</div>
+</article>
+<article>
+<figure style="--bar:#248276">
+<figcaption>Neuroscience<br>Overall score (0–1)</figcaption>
+<div style="--w:94.5%"><b>0.945</b>VCG</div>
+<div style="--w:85.6%;--bar:#829fa7"><b>0.856</b>Nature-skill</div>
+<div style="--w:75.4%;--bar:#829fa7"><b>0.754</b>Base LLM</div>
+</figure>
+<div>
+<h3>Scientific Writing Hallucination: A Taxonomy, a Benchmark, and a Framework</h3>
+<div class="meta">Accepted at the <em>DiMiGenAIS Workshop at AAAI 2027</em></div>
+<p>We built a benchmark of 60 papers across four disciplines to evaluate whether AI-generated manuscripts report numbers faithfully, respect section boundaries, cite evidence accurately, and remain coherent. Our Verifiable Claim Grounding (VCG) framework scored 0.945 on neuroscience papers, compared with 0.856 for Nature-skill. Relative gains over Nature-skill ranged from 10.4% in neuroscience to 14.9% in chemistry.</p>
+<p class="meta">We plan to release the benchmark and evaluation code on GitHub.</p>
+</div>
+</article>
+<article>
+<figure style="--bar:#7162a5">
+<figcaption>Subject-dependent<br>mean accuracy</figcaption>
+<div style="--w:97.51%"><b>97.51%</b>SEED</div>
+<div style="--w:96.13%"><b>96.13%</b>SEED-IV</div>
+</figure>
+<div>
+<h3><a href="https://doi.org/10.1088/2057-1976/ae55aa">EEG-CMT: spatial-temporal representation of EEG for emotion recognition using convolutional neural networks and vision transformers</a></h3>
+Tianyuan Mei*, <strong>Yuxuan Wang*</strong>, Huixing Gou, Chuangchuang Chang, Shiang Hu, and Xiaochu Zhang
+<div class="meta">* Co-first authors · <em>Biomedical Physics &amp; Engineering Express</em>, 2026</div>
+<p>We encoded relative electrode positions and combined convolutions with self-attention to capture local EEG patterns and long-range dependencies for emotion recognition.</p>
+</div>
+</article>
+<h2 id="experience">Internship</h2>
+<strong>iFLYTEK</strong> · Algorithm Engineering Intern · 2025.11–2026.05
+<p>I reproduced Chronos-2 and Timer-XL to compare direct multi-step forecasting with autoregressive prediction. My work focused on two challenges in long time series: finding relevant history and handling shifts in the local signal distribution.</p>
+<p>For Chronos-2, I split each 8,192-step window into 16 segments. An attention-based selector kept the latest segment and the seven most relevant earlier ones, reducing the input from 512 to 256 patch tokens. I normalized each segment separately and added its local statistics back to the patch embeddings. I trained the selector with a frozen backbone before jointly fine-tuning it with sparse layers that route each token to two of four experts.</p>
+<p>Across 97 GIFT-Eval tasks and three random seeds, the model improved the WQL Skill Score from <strong>51.41 ± 0.06 to 51.91 ± 0.04</strong>, with gains on 64 tasks. Compared with full-context Chronos-2, it increased end-to-end throughput by about <strong>31%</strong> and reduced peak GPU memory use by about <strong>17%</strong>.</p>
+</main>
+<footer>Layout inspired by <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.</footer>
+</html>
+
