@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yuxuan Wang | 王钰煊</title>
+<style>
+body{max-width:760px;margin:44px auto;padding:0 22px;color:#161616;font:15px/1.48 Lato,Arial,sans-serif}
+header,article{display:grid;align-items:center;gap:34px}
+header{grid-template-columns:1fr 30%}
+img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 24%;border-radius:50%}
+h1,h2{font-weight:400;line-height:1.2}
+h1,nav{text-align:center}
+h1{font-size:32px;margin:0 0 18px}
+h1 span{font-size:24px;white-space:nowrap}
+h2{font-size:23px;margin:36px 0 16px}
+a{color:#1772d0;text-decoration:none}
+a:hover,a:focus{color:#d46400;text-decoration:underline}
+nav a{margin:0 7px}
+article{grid-template-columns:170px 1fr;margin:26px 0;gap:25px}
+article p{margin:7px 0 0}
+svg{width:100%;font:12px Arial;fill:#34445a}
+footer{text-align:right;font-size:13px;margin-top:42px}
+@media(max-width:600px){body{margin:24px auto}header,article{grid-template-columns:1fr;gap:12px}img{grid-row:1;width:146px;justify-self:center}svg{width:180px;justify-self:center}nav a{margin:0 3px}}
+</style>
+<main>
+<header>
+<div>
+<h1>Yuxuan Wang <span lang="zh">王钰煊</span></h1>
+<p>I'm a master's student in artificial intelligence at the <a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a>. I received my bachelor's degree in communication engineering from Northeast Forestry University in 2024.</p>
+<p>I study how models can learn from EEG signals recorded across different people and tasks. I also work on time series forecasting and language models for scientific writing.</p>
+<nav><a href="#research">Research</a> / <a href="#projects">Projects</a> / <a href="#experience">Experience</a></nav>
+</div>
+<img src="portrait.jpeg" alt="Yuxuan Wang">
+</header>
+<h2 id="research">Research</h2>
+<article>
+<svg viewBox="0 0 170 124" role="img" aria-label="Balanced accuracy of MoEEG and EEGPT on two EEG benchmarks">
+<text x="2" y="12">Balanced accuracy</text>
+<text x="2" y="35">PhysioP300</text><text x="124" y="35">68.11%</text>
+<path stroke="#377bb6" stroke-width="8" d="M2 45h136.22 M2 88h147.16"/>
+<path stroke="#a6becf" stroke-width="8" d="M2 55h130.34 M2 98h144.3"/>
+<text x="2" y="78">BCIC-2B</text><text x="124" y="78">73.58%</text>
+<path stroke="#377bb6" stroke-width="8" d="M2 117h10"/><text x="17" y="121">MoEEG</text>
+<path stroke="#a6becf" stroke-width="8" d="M91 117h10"/><text x="106" y="121">EEGPT</text>
+</svg>
+<div><strong>MoEEG — Learning transferable EEG representations</strong><br>
+<em>CogSci 2026</em> · Full paper accepted
+<p>We trained a mixture-of-experts Transformer on five EEG datasets. The model learns to predict hidden representations and reconstruct masked waveforms. With the encoder frozen, it outperformed EEGPT by 2.94 percentage points on PhysioP300 and 1.43 points on BCIC-2B in balanced accuracy.</p></div>
+</article>
+<h2 id="projects">Selected Projects</h2>
+<article>
+<svg viewBox="0 0 170 108" role="img" aria-label="Recall at 15 increased from 76 to 84 percent">
+<text x="3" y="14">Recall@15</text>
+<path stroke="#a6becf" stroke-width="12" d="M3 49h114"/><path stroke="#258878" stroke-width="12" d="M3 91h126"/>
+<text x="3" y="37">Baseline</text><text x="122" y="53">76%</text><text x="3" y="79">Hybrid retrieval</text><text x="134" y="95">84%</text>
+</svg>
+<div><strong>Evidence checking for scientific writing</strong><br><em>October 2025 – May 2026</em>
+<p>I built a pipeline that checks numerical claims against experimental data and verifies whether cited papers support the text. Combining keyword and dense retrieval with reranking improved Recall@15 from 76% to 84% on 200 queries.</p></div>
+</article>
+<h2 id="experience">Experience</h2>
+<strong>iFLYTEK</strong> · Algorithm Engineering Intern · November 2025 – January 2026
+<p>I reproduced Chronos-2 and Timer-XL baselines and developed a method to select relevant segments from long time series for forecasting.</p>
+</main>
+<footer>Layout inspired by <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.</footer>
+</html>
